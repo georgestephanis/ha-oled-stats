@@ -1,0 +1,19 @@
+name: OLED Stats Display
+version: "1.1.0"
+slug: oled_stats
+description: Displays system stats on a 128x64 SSD1306 OLED connected via I2C
+url: https://github.com/georgestephanis/ha-oled-stats
+arch:
+  - aarch64
+devices:
+  - /dev/i2c-1
+options:
+  script: monitor
+  rotation: 1
+schema:
+  script: "match(stats|monitor|psutil)"
+  rotation: "int(1,2)"
+startup: system
+boot: auto
+host_network: true
+init: false
