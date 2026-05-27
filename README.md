@@ -1,5 +1,9 @@
 # ha-oled-stats
 
+> **Credit:** This is primarily the work of [@mklements](https://github.com/mklements) and contributors to [mklements/OLED_Stats](https://github.com/mklements/OLED_Stats). The Home Assistant OS adaptation was worked out by [@4ngel2769](https://github.com/4ngel2769) and [@Macleykun](https://github.com/Macleykun) in [mklements/OLED_Stats#28](https://github.com/mklements/OLED_Stats/issues/28) — @4ngel2769 diagnosed the HAOS-specific problems and provided the setup directions, and @Macleykun helped follow up on the solution. This repository just packages that work as an installable Home Assistant add-on to make it easier to deploy.
+
+---
+
 Home Assistant add-on repository: display system stats on a 128×64 SSD1306 OLED connected via I2C to your Home Assistant Pi.
 
 ## Add-ons

@@ -1,5 +1,7 @@
 # OLED Stats Display
 
+> **Credit:** This add-on is based on [mklements/OLED_Stats](https://github.com/mklements/OLED_Stats). The Home Assistant OS adaptation was worked out by [@4ngel2769](https://github.com/4ngel2769) and [@Macleykun](https://github.com/Macleykun) in [issue #28](https://github.com/mklements/OLED_Stats/issues/28). This repository packages their work as an installable HA add-on.
+
 Displays system stats on a 128×64 SSD1306 OLED connected to your Home Assistant Pi via I2C.
 
 Shows: IP address · CPU load · RAM usage · disk usage · CPU temperature
